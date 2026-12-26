@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ayoub Chahid, AI-powered full-stack developer">
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.p{animation:b 4s ease-in-out infinite}@keyframes b{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="1200" height="320" rx="18" fill="#0d1117"/>
+<defs><rect id="o" width="28" height="28" rx="6" fill="#161b2e"/><rect id="g" width="28" height="28" rx="6" fill="#9ff5b4"/><g id="row"><use href="#o" x="880"/><use href="#o" x="914"/><use href="#o" x="948"/><use href="#o" x="982"/><use href="#o" x="1016"/><use href="#o" x="1050"/><use href="#o" x="1084"/><use href="#o" x="1118"/></g></defs>
+<use href="#row" y="44"/><use href="#row" y="78"/><use href="#row" y="112"/><use href="#row" y="146"/><use href="#row" y="180"/><use href="#row" y="214"/><use href="#row" y="248"/>
+<g class="p"><use href="#g" x="914" y="44"/><use href="#g" x="880" y="78"/><use href="#g" x="914" y="78"/><use href="#g" x="948" y="78"/><use href="#g" x="914" y="112"/></g>
+<g class="p" style="animation-delay:1s"><use href="#g" x="1084" y="44"/><use href="#g" x="1050" y="78"/><use href="#g" x="1084" y="78"/><use href="#g" x="1118" y="78"/><use href="#g" x="1084" y="112"/></g>
+<g class="p" style="animation-delay:2s"><use href="#g" x="914" y="214"/><use href="#g" x="1084" y="214"/><use href="#g" x="948" y="248"/><use href="#g" x="982" y="248"/><use href="#g" x="1016" y="248"/><use href="#g" x="1050" y="248"/></g>
+<text class="m" x="64" y="92" font-size="22" fill="#9ff5b4">&gt; hello, world</text>
+<text class="t" x="60" y="162" font-size="62" font-weight="800" fill="#f0f6fc">Ayoub Chahid</text>
+<text class="t" x="64" y="212" font-size="30" font-weight="600" fill="#a78bfa">AI-powered Full-Stack Developer</text>
+<text class="t" x="64" y="258" font-size="22" fill="#8b949e">Building SaaS products people trust · Casablanca, Morocco</text>
+</svg>
